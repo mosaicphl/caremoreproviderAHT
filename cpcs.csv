@@ -1,4 +1,4 @@
-﻿LOB,Supervisor,Name ,Handled Calls ,AHT seconds,ACW Ave,Hold Ave,Transfer rate%,
+﻿up,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
 CPCS,"Navarra, Mark Debby","Camarino, Mark",11,529,44,,0.00%,62.78%
 CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",11,495,42,,0.00%,60.72%
 CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",11,493,40,,0.00%,71.26%
