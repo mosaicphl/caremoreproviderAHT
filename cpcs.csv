@@ -1,11 +1,22 @@
-﻿up,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",4,569,44,,0.00%,67.91%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",4,469,39,,0.00%,52.78%
-CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",1,455,44,,0.00%,51.55%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",7,338,38,,0.00%,62.56%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",5,335,44,,0.00%,51.53%
-CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",2,275,44,,0.00%,47.63%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",1,2252,44,,0.00%,84.19%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",5,386,44,71,0.00%,43.27%
-CPCS,"Molina, Schubert Jr.","Gador, George II",8,210,21,,0.00%,34.40%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",3,198,44,,0.00%,16.35%
+﻿LOB,Supervisor,Name ,Handled Calls ,AHT seconds,ACW Ave,Hold Ave,Transfer rate%,
+CPCS,"Navarra, Mark Debby","Camarino, Mark",11,529,44,,0.00%,62.78%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",11,495,42,,0.00%,60.72%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",11,493,40,,0.00%,71.26%
+CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",10,435,44,41,0.00%,64.63%
+CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",9,434,42,,0.00%,56.94%
+CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",9,427,34,,11.11%,56.69%
+CPCS,"Navarra, Mark Debby","Aragon, Antonio Iii",5,373,35,,20.00%,63.52%
+CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",12,361,39,,0.00%,58.41%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",11,339,40,,9.09%,50.47%
+CPCS,"Navarra, Mark Debby","Judicpa, Judegin",13,294,44,,0.00%,56.02%
+CPCS,"Navarra, Mark Debby","Baumbad, Joshua",6,290,44,,0.00%,60.45%
+CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",4,234,44,,0.00%,50.19%
+CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",4,1055,44,,0.00%,81.90%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",3,907,44,,0.00%,75.35%
+CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",5,734,5,,0.00%,77.86%
+CPCS,"Molina, Schubert Jr.","Galvez, Christian",3,697,44,,0.00%,82.72%
+CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",1,579,44,,0.00%,62.25%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",11,481,44,72,0.00%,60.27%
+CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",7,475,44,,0.00%,68.06%
+CPCS,"Molina, Schubert Jr.","Gador, George II",12,339,23,,0.00%,46.66%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",9,270,44,,0.00%,33.35%
