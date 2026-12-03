@@ -1,22 +1,10 @@
-﻿up,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",11,529,44,,0.00%,62.78%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",11,495,42,,0.00%,60.72%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",11,493,40,,0.00%,71.26%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",10,435,44,41,0.00%,64.63%
-CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",9,434,42,,0.00%,56.94%
-CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",9,427,34,,11.11%,56.69%
-CPCS,"Navarra, Mark Debby","Aragon, Antonio Iii",5,373,35,,20.00%,63.52%
-CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",12,361,39,,0.00%,58.41%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",11,339,40,,9.09%,50.47%
-CPCS,"Navarra, Mark Debby","Judicpa, Judegin",13,294,44,,0.00%,56.02%
-CPCS,"Navarra, Mark Debby","Baumbad, Joshua",6,290,44,,0.00%,60.45%
-CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",4,234,44,,0.00%,50.19%
-CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",4,1055,44,,0.00%,81.90%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",3,907,44,,0.00%,75.35%
-CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",5,734,5,,0.00%,77.86%
-CPCS,"Molina, Schubert Jr.","Galvez, Christian",3,697,44,,0.00%,82.72%
-CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",1,579,44,,0.00%,62.25%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",11,481,44,72,0.00%,60.27%
-CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",7,475,44,,0.00%,68.06%
-CPCS,"Molina, Schubert Jr.","Gador, George II",12,339,23,,0.00%,46.66%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",9,270,44,,0.00%,33.35%
+﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",4,638,44,,0.00%,50.80%
+CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",2,505,29,,0.00%,51.49%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",5,426,44,,0.00%,50.78%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",4,359,33,,25.00%,49.94%
+CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",3,221,44,,0.00%,31.92%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",5,204,36,,0.00%,19.05%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",3,686,44,,0.00%,71.41%
+CPCS,"Molina, Schubert Jr.","Gador, George II",5,349,27,,0.00%,27.18%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",6,205,44,,0.00%,19.59%
