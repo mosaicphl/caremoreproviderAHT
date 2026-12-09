@@ -1,9 +1,19 @@
 ﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",1,1536,44,,0.00%,74.28%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",3,660,44,,0.00%,54.29%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",2,568,44,,0.00%,38.33%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",6,310,44,,0.00%,30.15%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",4,374,44,159,0.00%,30.26%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",3,370,44,,0.00%,29.18%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",4,357,44,,0.00%,30.08%
-CPCS,"Molina, Schubert Jr.","Gador, George II",4,272,9,,25.00%,18.22%
+CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",23,532,42,,4.35%,77.87%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",26,489,44,,0.00%,69.34%
+CPCS,"Navarra, Mark Debby","Aragon, Antonio Iii",26,488,42,147,3.85%,80.36%
+CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",26,436,39,,0.00%,78.25%
+CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",25,434,42,,4.00%,66.86%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",35,383,42,,0.00%,72.25%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",35,372,43,1,2.86%,68.32%
+CPCS,"Navarra, Mark Debby","Judicpa, Judegin",35,359,40,,8.57%,68.00%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",37,350,44,,0.00%,57.38%
+CPCS,"Navarra, Mark Debby","Baumbad, Joshua",24,327,42,,4.17%,70.71%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",25,561,37,108,0.00%,69.58%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",21,491,44,114,0.00%,62.16%
+CPCS,"Molina, Schubert Jr.","Galvez, Christian",21,486,42,,4.76%,79.54%
+CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",2,471,1,,0.00%,100.00%
+CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",26,443,25,,3.85%,79.32%
+CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",27,433,44,79,0.00%,82.16%
+CPCS,"Molina, Schubert Jr.","Gador, George II",21,386,26,27,4.76%,51.21%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",31,315,44,,0.00%,57.22%
