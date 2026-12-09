@@ -1,20 +1,9 @@
 ﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",29,444,43,62,3.45%,68.48%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",30,423,44,,0.00%,67.13%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",33,411,46,,0.00%,69.93%
-CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",29,398,44,,0.00%,71.70%
-CPCS,"Navarra, Mark Debby","Baumbad, Joshua",26,388,43,,0.00%,70.54%
-CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",31,380,41,,0.00%,73.39%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",36,375,40,,5.56%,67.38%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",27,350,44,,0.00%,69.88%
-CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",31,345,43,,0.00%,70.05%
-CPCS,"Navarra, Mark Debby","Judicpa, Judegin",31,338,43,,3.23%,66.58%
-CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",18,658,44,,0.00%,83.76%
-CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",19,543,44,279,0.00%,73.93%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",23,507,44,52,0.00%,77.04%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",26,477,42,,0.00%,70.30%
-CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",19,459,14,,0.00%,68.94%
-CPCS,"Molina, Schubert Jr.","Galvez, Christian",18,415,39,,5.56%,70.79%
-CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",3,337,0,,0.00%,100.00%
-CPCS,"Molina, Schubert Jr.","Gador, George II",42,336,37,53,7.14%,70.65%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",29,309,41,1,3.45%,73.94%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",1,1536,44,,0.00%,74.28%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",3,660,44,,0.00%,54.29%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",2,568,44,,0.00%,38.33%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",6,310,44,,0.00%,30.15%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",4,374,44,159,0.00%,30.26%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",3,370,44,,0.00%,29.18%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",4,357,44,,0.00%,30.08%
+CPCS,"Molina, Schubert Jr.","Gador, George II",4,272,9,,25.00%,18.22%
