@@ -1,4 +1,4 @@
-LOB,Supervisor,Handled,AHT,ACW Ave,Hold Ave,TR% Ave,Occupancy%
-CPCS,"Navarra, Mark Debby",288,399,43,7,1.04%,54.93%
-CPCS,"Molina, Schubert Jr.",109,448,39,1,1.83%,55.56%
-CPCS,Grand Total,397,412,42,5,1.26%,55.12%
+la,Supervisor,Handled,AHT,ACW Ave,Hold Ave,TR% Ave,Occupancy%
+CPCS,"Navarra, Mark Debby",31,398,43,--,0.00%,100.00%
+CPCS,"Molina, Schubert Jr.",26,382,42,--,3.85%,100.00%
+CPCS,Grand Total,57,391,43,--,1.75%,100.00%
