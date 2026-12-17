@@ -1,20 +1,12 @@
 ﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",24,461,40,,0.00%,80.89%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",34,419,44,,0.00%,73.87%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",31,409,43,94,3.23%,82.31%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",37,382,42,,0.00%,67.31%
-CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",30,366,43,10,0.00%,75.19%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",30,365,44,,0.00%,74.25%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",33,363,44,,0.00%,63.56%
-CPCS,"Navarra, Mark Debby","Aragon, Antonio Iii",32,362,44,,0.00%,82.36%
-CPCS,"Navarra, Mark Debby","Judicpa, Judegin",27,356,42,,7.41%,76.90%
-CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",24,657,20,,4.17%,81.29%
-CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",21,635,42,4,4.76%,83.62%
-CPCS,"Molina, Schubert Jr.","Galvez, Christian",19,589,42,,0.00%,78.25%
-CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",21,561,44,,0.00%,78.41%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",25,534,43,169,0.00%,78.51%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",34,412,42,,2.94%,73.74%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",37,358,43,,2.70%,60.08%
-CPCS,"Molina, Schubert Jr.","Gador, George II",35,346,30,,2.86%,64.90%
-CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",1,130,8,,0.00%,100.00%
-CPCS,"Molina, Schubert Jr.","Laguda, Jason",1,57,0,,0.00%,100.00%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",3,481,44,,0.00%,41.79%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",4,418,33,,0.00%,60.94%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",5,371,44,,0.00%,35.95%
+CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",1,277,44,,0.00%,18.85%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",5,232,44,,0.00%,24.18%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",4,289,44,,0.00%,26.83%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",4,251,44,,0.00%,28.36%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",6,234,37,,16.67%,22.54%
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
