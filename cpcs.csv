@@ -1,12 +1,19 @@
 ﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",3,481,44,,0.00%,41.79%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",4,418,33,,0.00%,60.94%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",5,371,44,,0.00%,35.95%
-CPCS,"Navarra, Mark Debby","Calamcaman, Anie Marie",1,277,44,,0.00%,18.85%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",5,232,44,,0.00%,24.18%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",4,289,44,,0.00%,26.83%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",4,251,44,,0.00%,28.36%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",6,234,37,,16.67%,22.54%
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
+CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",19,450,44,,0.00%,53.14%
+CPCS,"Navarra, Mark Debby","Aragon, Antonio Iii",19,431,40,39,0.00%,56.71%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",26,388,41,,0.00%,52.33%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",27,385,44,,0.00%,45.56%
+CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",21,377,42,,4.76%,46.96%
+CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",22,375,40,,0.00%,51.11%
+CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",22,352,42,,0.00%,49.66%
+CPCS,"Navarra, Mark Debby","Judicpa, Judegin",22,290,42,1,4.55%,39.98%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",28,270,42,,3.57%,39.19%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",12,752,44,,0.00%,57.09%
+CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",17,577,41,,5.88%,71.24%
+CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",19,571,39,49,10.53%,70.72%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",13,527,41,81,7.69%,54.36%
+CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",12,435,28,,0.00%,52.18%
+CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",1,350,0,,0.00%,100.00%
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",17,335,44,,0.00%,44.37%
+CPCS,"Molina, Schubert Jr.","Gador, George II",22,324,21,,4.55%,41.36%
+CPCS,"Molina, Schubert Jr.","Galvez, Christian",17,306,44,,0.00%,49.11%
