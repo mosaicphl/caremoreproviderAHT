@@ -1,23 +1,8 @@
 ﻿LOB,Supervisor,Name,Handled,AHT,ACW Ave,Hold Ave,Transfer Rate%,Occupancy%
-CPCS,"Navarra, Mark Debby","Laida, Shawfiel Hope",10,715,40,,10.00%,52.23%
-CPCS,"Navarra, Mark Debby","Villan, Anna Mae",11,598,44,77,0.00%,58.01%
-CPCS,"Navarra, Mark Debby","Velez, Jastine Marie",12,574,44,90,0.00%,59.21%
-CPCS,"Navarra, Mark Debby","Baumbad, Joshua",5,564,21,,20.00%,99.86%
-CPCS,"Navarra, Mark Debby","Gimenez, Dylan Gaelle",9,547,44,98,0.00%,58.33%
-CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",19,499,39,,5.26%,78.94%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",22,444,42,,0.00%,65.74%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",26,438,44,,0.00%,68.25%
-CPCS,"Navarra, Mark Debby","Segubre, Markangelo",18,424,32,,27.78%,51.77%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",28,412,44,,0.00%,75.85%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",26,360,42,,3.85%,55.47%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",17,329,44,,0.00%,71.91%
-CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",17,719,41,,5.88%,85.00%
-CPCS,"Molina, Schubert Jr.","Tiburan, Swinny",2,539,44,,0.00%,92.69%
-CPCS,"Molina, Schubert Jr.","Galvez, Christian",19,538,44,,0.00%,82.25%
-CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",20,498,19,,0.00%,84.66%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",22,497,44,,0.00%,65.54%
-CPCS,"Molina, Schubert Jr.","Laguda, Jason",3,495,2,,0.00%,100.00%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",22,477,44,111,0.00%,59.38%
-CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",8,416,6,,0.00%,71.66%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",32,371,44,,0.00%,61.24%
-CPCS,"Molina, Schubert Jr.","Gador, George II",32,285,21,,0.00%,51.56%
+CPCS,"Navarra, Mark Debby","Laida, Shawfiel Hope",1,843,44,,0.00%,100.00%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",4,588,44,66,0.00%,68.92%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",6,433,37,,0.00%,48.33%
+CPCS,"Navarra, Mark Debby","Segubre, Markangelo",2,338,22,,50.00%,18.02%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",10,302,44,,0.00%,72.45%
+CPCS,"Molina, Schubert Jr.","Gador, George II",5,329,10,,0.00%,39.91%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",3,297,44,,0.00%,31.36%
